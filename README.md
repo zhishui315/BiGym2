@@ -1,3 +1,9 @@
+## 中文复现展示
+
+在 WSL2 Ubuntu 上部署了 BiGym 2.0 网页遥控，并逐步复现一条 Unitree G1 打开顶层抽屉的官方 VR 示范。553 步的关节状态和下肢控制器输出均与原始记录精确一致。
+
+[部署与复现流程](reproduction/README.md) · [11 秒复现视频](reproduction/drawer-top-open.mp4) · [结果 JSON](reproduction/drawer-top-open.json)
+
 <p align="center"><img alt="BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation" src="https://bigym2.github.io/readme/teaser.jpg" width="100%"></p>
 
 <p align="center">
